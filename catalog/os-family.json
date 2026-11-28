@@ -1,0 +1,1258 @@
+{
+  "project": "BudgieOS Family",
+  "catalog_version": "1.0",
+  "total_concepts": 300,
+  "groups": [
+    {
+      "name": "Core BudgieOS",
+      "entries": [
+        {
+          "name": "BudgieOS",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS V2",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Lite",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Pro",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Ultimate",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Classic",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Next",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS X",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS XS",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Z",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Rock",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Blue",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Studio",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Developer",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Server",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Workstation",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Home",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Education",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Enterprise",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Recovery",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Rescue",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Secure",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Gaming",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Creator",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Cloud",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Edge",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS IoT",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Embedded",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS ARM",
+          "status": "planned"
+        },
+        {
+          "name": "BudgieOS Mobile",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "name": "BSD family concepts",
+      "entries": [
+        {
+          "name": "FreeBud",
+          "status": "planned"
+        },
+        {
+          "name": "OpenBud",
+          "status": "planned"
+        },
+        {
+          "name": "NetBud",
+          "status": "planned"
+        },
+        {
+          "name": "DragonBud",
+          "status": "planned"
+        },
+        {
+          "name": "GhostBud",
+          "status": "planned"
+        },
+        {
+          "name": "MidnightBud",
+          "status": "planned"
+        },
+        {
+          "name": "TrueBud",
+          "status": "planned"
+        },
+        {
+          "name": "HardenBud",
+          "status": "planned"
+        },
+        {
+          "name": "DeskBud",
+          "status": "planned"
+        },
+        {
+          "name": "JailBud",
+          "status": "planned"
+        },
+        {
+          "name": "PortsBud",
+          "status": "planned"
+        },
+        {
+          "name": "PFbud",
+          "status": "planned"
+        },
+        {
+          "name": "ZFSBud",
+          "status": "planned"
+        },
+        {
+          "name": "BSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "UnixBud",
+          "status": "planned"
+        },
+        {
+          "name": "MiniBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "NanoBud",
+          "status": "planned"
+        },
+        {
+          "name": "LiveBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "RouterBud",
+          "status": "planned"
+        },
+        {
+          "name": "StorageBud",
+          "status": "planned"
+        },
+        {
+          "name": "ServerBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "DesktopBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "SecureBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "ResearchBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "LegacyBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "PortableBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "CloudBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "EdgeBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "ArmBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "BSDStudio",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "name": "Linux-inspired concepts",
+      "entries": [
+        {
+          "name": "Libud",
+          "status": "planned"
+        },
+        {
+          "name": "Mintbud",
+          "status": "planned"
+        },
+        {
+          "name": "Ubunbud",
+          "status": "planned"
+        },
+        {
+          "name": "Debbud",
+          "status": "planned"
+        },
+        {
+          "name": "FedorBud",
+          "status": "planned"
+        },
+        {
+          "name": "ArchBud",
+          "status": "planned"
+        },
+        {
+          "name": "ManjaBud",
+          "status": "planned"
+        },
+        {
+          "name": "GentooBud",
+          "status": "planned"
+        },
+        {
+          "name": "Susebud",
+          "status": "planned"
+        },
+        {
+          "name": "Kalibud",
+          "status": "planned"
+        },
+        {
+          "name": "ParrotBud",
+          "status": "planned"
+        },
+        {
+          "name": "PopBud",
+          "status": "planned"
+        },
+        {
+          "name": "ZorinBud",
+          "status": "planned"
+        },
+        {
+          "name": "ElementaryBud",
+          "status": "planned"
+        },
+        {
+          "name": "SolusBud",
+          "status": "planned"
+        },
+        {
+          "name": "VoidBud",
+          "status": "planned"
+        },
+        {
+          "name": "AlpineBud",
+          "status": "planned"
+        },
+        {
+          "name": "NixBud",
+          "status": "planned"
+        },
+        {
+          "name": "GuixBud",
+          "status": "planned"
+        },
+        {
+          "name": "SlackBud",
+          "status": "planned"
+        },
+        {
+          "name": "RockyBud",
+          "status": "planned"
+        },
+        {
+          "name": "AlmaBud",
+          "status": "planned"
+        },
+        {
+          "name": "OracleBud",
+          "status": "planned"
+        },
+        {
+          "name": "RhelBud",
+          "status": "planned"
+        },
+        {
+          "name": "CentBud",
+          "status": "planned"
+        },
+        {
+          "name": "KdeBud",
+          "status": "planned"
+        },
+        {
+          "name": "GnomeBud",
+          "status": "planned"
+        },
+        {
+          "name": "XfceBud",
+          "status": "planned"
+        },
+        {
+          "name": "MateBud",
+          "status": "planned"
+        },
+        {
+          "name": "CinnamonBud",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "name": "Unix and classic systems",
+      "entries": [
+        {
+          "name": "Unbud",
+          "status": "planned"
+        },
+        {
+          "name": "AixBud",
+          "status": "planned"
+        },
+        {
+          "name": "SolarBud",
+          "status": "planned"
+        },
+        {
+          "name": "IllumosBud",
+          "status": "planned"
+        },
+        {
+          "name": "OpenSolarBud",
+          "status": "planned"
+        },
+        {
+          "name": "HpuxBud",
+          "status": "planned"
+        },
+        {
+          "name": "IrixBud",
+          "status": "planned"
+        },
+        {
+          "name": "MinixBud",
+          "status": "planned"
+        },
+        {
+          "name": "QnxBud",
+          "status": "planned"
+        },
+        {
+          "name": "Plan9Bud",
+          "status": "planned"
+        },
+        {
+          "name": "InfernoBud",
+          "status": "planned"
+        },
+        {
+          "name": "ResearchUnixBud",
+          "status": "planned"
+        },
+        {
+          "name": "SysVBud",
+          "status": "planned"
+        },
+        {
+          "name": "BsdUnixBud",
+          "status": "planned"
+        },
+        {
+          "name": "PosixBud",
+          "status": "planned"
+        },
+        {
+          "name": "XenixBud",
+          "status": "planned"
+        },
+        {
+          "name": "UltrixBud",
+          "status": "planned"
+        },
+        {
+          "name": "Tru64Bud",
+          "status": "planned"
+        },
+        {
+          "name": "NextBud",
+          "status": "planned"
+        },
+        {
+          "name": "MachBud",
+          "status": "planned"
+        },
+        {
+          "name": "HurdBud",
+          "status": "planned"
+        },
+        {
+          "name": "GnuBud",
+          "status": "planned"
+        },
+        {
+          "name": "GnuHurdBud",
+          "status": "planned"
+        },
+        {
+          "name": "BusyBud",
+          "status": "planned"
+        },
+        {
+          "name": "ToyBud",
+          "status": "planned"
+        },
+        {
+          "name": "CoherentBud",
+          "status": "planned"
+        },
+        {
+          "name": "SyllableBud",
+          "status": "planned"
+        },
+        {
+          "name": "HaikuBud",
+          "status": "planned"
+        },
+        {
+          "name": "BeBud",
+          "status": "planned"
+        },
+        {
+          "name": "MorphBud",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "name": "Windows-inspired concepts",
+      "entries": [
+        {
+          "name": "WinBud",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Classic",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud 7",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud 10",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud 11",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud NT",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Server",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Home",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Pro",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Enterprise",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Education",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Lite",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Gaming",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Secure",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Workstation",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud ARM",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud IoT",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Recovery",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud PE",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Shell",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Terminal",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Studio",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Developer",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Cloud",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Legacy",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud 32",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud 64",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Retro",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Modern",
+          "status": "planned"
+        },
+        {
+          "name": "WinBud Blue",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "name": "Apple and mobile concepts",
+      "entries": [
+        {
+          "name": "MacBud",
+          "status": "planned"
+        },
+        {
+          "name": "BookBud",
+          "status": "planned"
+        },
+        {
+          "name": "iBud",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Phone",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Pad",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Watch",
+          "status": "planned"
+        },
+        {
+          "name": "iBud TV",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Mini",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Pro",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Air",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Studio",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Classic",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Touch",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Fold",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Lite",
+          "status": "planned"
+        },
+        {
+          "name": "iBud Max",
+          "status": "planned"
+        },
+        {
+          "name": "DroidBud",
+          "status": "planned"
+        },
+        {
+          "name": "AndroidBud",
+          "status": "planned"
+        },
+        {
+          "name": "AOSPbud",
+          "status": "planned"
+        },
+        {
+          "name": "GraphBud",
+          "status": "planned"
+        },
+        {
+          "name": "LineBud",
+          "status": "planned"
+        },
+        {
+          "name": "MobileBud",
+          "status": "planned"
+        },
+        {
+          "name": "PocketBud",
+          "status": "planned"
+        },
+        {
+          "name": "TabletBud",
+          "status": "planned"
+        },
+        {
+          "name": "WearBud",
+          "status": "planned"
+        },
+        {
+          "name": "TVBud",
+          "status": "planned"
+        },
+        {
+          "name": "AutoBud",
+          "status": "planned"
+        },
+        {
+          "name": "FoldBud",
+          "status": "planned"
+        },
+        {
+          "name": "FlexBud",
+          "status": "planned"
+        },
+        {
+          "name": "TouchBud",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "name": "Chrome and web systems",
+      "entries": [
+        {
+          "name": "Chrombud",
+          "status": "planned"
+        },
+        {
+          "name": "ChromeBud Flex",
+          "status": "planned"
+        },
+        {
+          "name": "WebBud",
+          "status": "planned"
+        },
+        {
+          "name": "CloudBud OS",
+          "status": "planned"
+        },
+        {
+          "name": "BrowserBud",
+          "status": "planned"
+        },
+        {
+          "name": "KioskBud",
+          "status": "planned"
+        },
+        {
+          "name": "EduCloudBud",
+          "status": "planned"
+        },
+        {
+          "name": "ThinClientBud",
+          "status": "planned"
+        },
+        {
+          "name": "NetbookBud",
+          "status": "planned"
+        },
+        {
+          "name": "WebAppBud",
+          "status": "planned"
+        },
+        {
+          "name": "SecureWebBud",
+          "status": "planned"
+        },
+        {
+          "name": "SchoolBud",
+          "status": "planned"
+        },
+        {
+          "name": "ClassBud",
+          "status": "planned"
+        },
+        {
+          "name": "RemoteBud",
+          "status": "planned"
+        },
+        {
+          "name": "StreamBud",
+          "status": "planned"
+        },
+        {
+          "name": "MiniWebBud",
+          "status": "planned"
+        },
+        {
+          "name": "EdgeWebBud",
+          "status": "planned"
+        },
+        {
+          "name": "TouchWebBud",
+          "status": "planned"
+        },
+        {
+          "name": "CloudDeskBud",
+          "status": "planned"
+        },
+        {
+          "name": "BrowserDeskBud",
+          "status": "planned"
+        },
+        {
+          "name": "ChromiumBud",
+          "status": "planned"
+        },
+        {
+          "name": "OpenWebBud",
+          "status": "planned"
+        },
+        {
+          "name": "FastWebBud",
+          "status": "planned"
+        },
+        {
+          "name": "SafeWebBud",
+          "status": "planned"
+        },
+        {
+          "name": "WebLiteBud",
+          "status": "planned"
+        },
+        {
+          "name": "WebProBud",
+          "status": "planned"
+        },
+        {
+          "name": "CloudLiteBud",
+          "status": "planned"
+        },
+        {
+          "name": "CloudProBud",
+          "status": "planned"
+        },
+        {
+          "name": "CloudGamingBud",
+          "status": "planned"
+        },
+        {
+          "name": "CloudServerBud",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "name": "Security and privacy concepts",
+      "entries": [
+        {
+          "name": "Tailbud",
+          "status": "planned"
+        },
+        {
+          "name": "WhonixBud",
+          "status": "planned"
+        },
+        {
+          "name": "QubesBud",
+          "status": "planned"
+        },
+        {
+          "name": "PrivacyBud",
+          "status": "planned"
+        },
+        {
+          "name": "AnonBud",
+          "status": "planned"
+        },
+        {
+          "name": "SecureBootBud",
+          "status": "planned"
+        },
+        {
+          "name": "ShieldBud",
+          "status": "planned"
+        },
+        {
+          "name": "VaultBud",
+          "status": "planned"
+        },
+        {
+          "name": "FortBud",
+          "status": "planned"
+        },
+        {
+          "name": "LockBud",
+          "status": "planned"
+        },
+        {
+          "name": "SandboxBud",
+          "status": "planned"
+        },
+        {
+          "name": "AuditBud",
+          "status": "planned"
+        },
+        {
+          "name": "ForensicBud",
+          "status": "planned"
+        },
+        {
+          "name": "PenTestBud",
+          "status": "planned"
+        },
+        {
+          "name": "LabBud",
+          "status": "planned"
+        },
+        {
+          "name": "NetworkGuardBud",
+          "status": "planned"
+        },
+        {
+          "name": "FirewallBud",
+          "status": "planned"
+        },
+        {
+          "name": "CryptoBud",
+          "status": "planned"
+        },
+        {
+          "name": "PrivacyLiteBud",
+          "status": "planned"
+        },
+        {
+          "name": "PrivacyProBud",
+          "status": "planned"
+        },
+        {
+          "name": "HardenedBud",
+          "status": "planned"
+        },
+        {
+          "name": "SafeDeskBud",
+          "status": "planned"
+        },
+        {
+          "name": "RescueSecureBud",
+          "status": "planned"
+        },
+        {
+          "name": "LiveSecureBud",
+          "status": "planned"
+        },
+        {
+          "name": "TorBud",
+          "status": "planned"
+        },
+        {
+          "name": "IsolationBud",
+          "status": "planned"
+        },
+        {
+          "name": "VerifyBud",
+          "status": "planned"
+        },
+        {
+          "name": "TrustBud",
+          "status": "planned"
+        },
+        {
+          "name": "DefenderBud",
+          "status": "planned"
+        },
+        {
+          "name": "GuardianBud",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "name": "Gaming and console concepts",
+      "entries": [
+        {
+          "name": "BU1",
+          "status": "planned"
+        },
+        {
+          "name": "PlayBud",
+          "status": "planned"
+        },
+        {
+          "name": "XboxBud",
+          "status": "planned"
+        },
+        {
+          "name": "SteamBud",
+          "status": "planned"
+        },
+        {
+          "name": "GameBud",
+          "status": "planned"
+        },
+        {
+          "name": "GameBud Lite",
+          "status": "planned"
+        },
+        {
+          "name": "GameBud Pro",
+          "status": "planned"
+        },
+        {
+          "name": "ArcadeBud",
+          "status": "planned"
+        },
+        {
+          "name": "RetroBud",
+          "status": "planned"
+        },
+        {
+          "name": "PixelBud",
+          "status": "planned"
+        },
+        {
+          "name": "ConsoleBud",
+          "status": "planned"
+        },
+        {
+          "name": "HandheldBud",
+          "status": "planned"
+        },
+        {
+          "name": "CloudGameBud",
+          "status": "planned"
+        },
+        {
+          "name": "VRBud",
+          "status": "planned"
+        },
+        {
+          "name": "ARBud",
+          "status": "planned"
+        },
+        {
+          "name": "GameStudioBud",
+          "status": "planned"
+        },
+        {
+          "name": "EsportsBud",
+          "status": "planned"
+        },
+        {
+          "name": "LowSpecBud",
+          "status": "planned"
+        },
+        {
+          "name": "HighFPSBud",
+          "status": "planned"
+        },
+        {
+          "name": "ControllerBud",
+          "status": "planned"
+        },
+        {
+          "name": "GameServerBud",
+          "status": "planned"
+        },
+        {
+          "name": "ModBud",
+          "status": "planned"
+        },
+        {
+          "name": "IndieBud",
+          "status": "planned"
+        },
+        {
+          "name": "RacingBud",
+          "status": "planned"
+        },
+        {
+          "name": "AdventureBud",
+          "status": "planned"
+        },
+        {
+          "name": "SandboxGameBud",
+          "status": "planned"
+        },
+        {
+          "name": "SimulationBud",
+          "status": "planned"
+        },
+        {
+          "name": "FightingBud",
+          "status": "planned"
+        },
+        {
+          "name": "SportsBud",
+          "status": "planned"
+        },
+        {
+          "name": "ClassicGameBud",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "name": "Special purpose and experimental",
+      "entries": [
+        {
+          "name": "DosBud",
+          "status": "planned"
+        },
+        {
+          "name": "Templbud",
+          "status": "planned"
+        },
+        {
+          "name": "OpenBSDbud",
+          "status": "planned"
+        },
+        {
+          "name": "ReactBud",
+          "status": "planned"
+        },
+        {
+          "name": "RedoxBud",
+          "status": "planned"
+        },
+        {
+          "name": "SerenityBud",
+          "status": "planned"
+        },
+        {
+          "name": "FuchsiaBud",
+          "status": "planned"
+        },
+        {
+          "name": "WasmBud",
+          "status": "planned"
+        },
+        {
+          "name": "RiscVBud",
+          "status": "planned"
+        },
+        {
+          "name": "Arm64Bud",
+          "status": "planned"
+        },
+        {
+          "name": "RaspberryBud",
+          "status": "planned"
+        },
+        {
+          "name": "PineBud",
+          "status": "planned"
+        },
+        {
+          "name": "RouterBudOS",
+          "status": "planned"
+        },
+        {
+          "name": "NASBud",
+          "status": "planned"
+        },
+        {
+          "name": "MediaBud",
+          "status": "planned"
+        },
+        {
+          "name": "HomeLabBud",
+          "status": "planned"
+        },
+        {
+          "name": "CarBud",
+          "status": "planned"
+        },
+        {
+          "name": "RobotBud",
+          "status": "planned"
+        },
+        {
+          "name": "DroneBud",
+          "status": "planned"
+        },
+        {
+          "name": "SmartTVBud",
+          "status": "planned"
+        },
+        {
+          "name": "SmartHomeBud",
+          "status": "planned"
+        },
+        {
+          "name": "FactoryBud",
+          "status": "planned"
+        },
+        {
+          "name": "MedicalLabBud",
+          "status": "planned"
+        },
+        {
+          "name": "ScienceBud",
+          "status": "planned"
+        },
+        {
+          "name": "AIStudioBud",
+          "status": "planned"
+        },
+        {
+          "name": "BuildBud",
+          "status": "planned"
+        },
+        {
+          "name": "TestBud",
+          "status": "planned"
+        },
+        {
+          "name": "BootBud",
+          "status": "planned"
+        },
+        {
+          "name": "KernelLabBud",
+          "status": "planned"
+        },
+        {
+          "name": "ArchitectureBud",
+          "status": "planned"
+        }
+      ]
+    }
+  ],
+  "note": "All entries are planned concepts; not completed operating systems."
+}
